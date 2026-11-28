@@ -1,0 +1,21 @@
+.container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: lightblue;
+    border: 3px solid skyblue;
+    padding: 3px;
+    height: 150px;
+}
+
+.item {
+    width: 40px;
+    height: 140px;
+    background-color: tomato;
+    border: 2px solid skyblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 20px;
+}

@@ -1,0 +1,39 @@
+body {
+    margin: 0;
+    background-color: #aaa;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 100vh;
+}
+
+.item {
+    width: 110px;
+    height: 110px;
+    border: 2px solid #444;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 18px;
+}
+
+.item1 {
+    background-color: skyblue;
+}
+
+.item2 {
+    background-color: rgb(7, 245, 7);
+}
+
+.item3 {
+    background-color: tomato;
+}
+
+.item4 {
+    background-color: #f39c12;
+}
