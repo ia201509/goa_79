@@ -1,0 +1,82 @@
+.attribution { font-size: 0.6875rem; text-align: center; }
+.attribution a { color: hsl(228, 45%, 44%); }
+    
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: white;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Montserrat', sans-serif;
+  padding: 20px;
+}
+
+.card {
+  background-color: white;
+  width: 100%;
+  max-width: 555px;
+  display: flex;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.card img {
+  width: 50%;
+  object-fit: cover;
+}
+
+.content {
+  width: 50%;
+  padding: 30px;
+}
+
+.category {
+  color: hsl(225, 12%, 45%);
+  font-size: 10px;
+  letter-spacing: 5px;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-family: 'Fraunces', serif;
+  font-size: 25px;
+  line-height: 1;
+  color: black;
+  margin-bottom: 25px;
+}
+
+.description {
+  color: hsl(228, 12%, 48%);
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.price {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.new-price {
+  color: hsl(150, 30%, 35%);
+  font-family: 'Fraunces', serif;
+  font-size: 25px;
+}
+
+.old-price {
+  color: hsl(220, 12%, 48%);
+  font-size: 12px;
+  text-decoration: line-through;
+}
+
+
+
+
