@@ -1,0 +1,154 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: black;
+  color: wheat;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.header {
+  text-align: center;
+  padding: 40px 20px 30px;
+}
+
+.header h1 {
+  color: plum;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.header p {
+  color: grey;
+  font-size: 0.95rem;
+}
+
+
+.container {
+  max-width: 860px;
+  margin: 0 auto 50px;
+  padding: 0 20px;
+  display: grid;
+  gap: 24px;
+  width: 100%;
+}
+
+
+.card {
+  background-color: black;
+  border: 1px solid brown;
+  border-radius: 14px;
+  padding: 28px;
+}
+
+.card h2 {
+  font-size: 1.25rem;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+
+.restaurant-item {
+  margin-bottom: 20px;
+}
+
+.restaurant-item h3 {
+  font-size: 0.95rem;
+  margin-bottom: 5px;
+}
+
+.restaurant-item p,
+.hours p {
+  color: grey;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.hours {
+  margin-top: 30px;
+}
+
+.hours h2 {
+  margin-bottom: 15px;
+}
+
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 1rem;
+  margin-bottom: 10px;
+  color: wheat;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 10000px;
+  background-color: black;
+  border: 1px solid brown;
+  border-radius: 10px;
+  padding: 10px 15px;
+  color: wheat;
+  font-size: 1rem;
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.5s;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: grey;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: yellow;
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 110px;
+}
+
+
+.btn-send {
+  background-color: yellow;
+  color: black;
+  border: none;
+  border-radius: 1000px;
+  padding: 10px 25px;
+  font-size: 1rem;
+  font-weight: 700px;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.btn-send:hover {
+  background-color: yellow;
+}
+
+.btn-send:active {
+  transform: scale(0.100);
+}
+
+
+.footer-bar {
+  height: 14px;
+  background-color: red;
+  width: 10000px;
+}
+
+
